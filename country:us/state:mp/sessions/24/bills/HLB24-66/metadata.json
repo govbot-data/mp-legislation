@@ -54,5 +54,7 @@
     "classification": "state",
     "division_id": "ocd-division/country:us/territory:mp"
   },
-  "_processing": {}
+  "_processing": {
+    "text_extraction_latest_update": "2026-12-02T12:25:06.520016Z"
+  }
 }
