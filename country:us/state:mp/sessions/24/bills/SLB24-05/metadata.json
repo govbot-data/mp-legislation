@@ -28,6 +28,30 @@
       }
     },
     {
+      "description": "House First Reading",
+      "date": "2026-10-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T05:02:15Z"
+      }
+    },
+    {
+      "description": "House Final Reading",
+      "date": "2026-10-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T05:02:15Z"
+      }
+    },
+    {
       "description": "Senate First Reading",
       "date": "2026-08-14",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -92,7 +116,7 @@
     "division_id": "ocd-division/country:us/territory:mp"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T21:57:05Z",
+    "logs_latest_update": "2026-12-10T05:02:15Z",
     "text_extraction_unavailable": {
       "reason": "download_failed",
       "checked_at": "2026-12-04T21:58:07.305838Z"

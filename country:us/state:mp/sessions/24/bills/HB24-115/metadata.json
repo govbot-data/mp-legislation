@@ -41,14 +41,14 @@
     },
     {
       "description": "House Final Reading",
-      "date": "2026-11-17",
+      "date": "2026-11-09",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
         "reading-2"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-11-27T20:11:44Z"
+        "log_file_created": "2026-12-10T05:02:15Z"
       }
     },
     {
@@ -61,6 +61,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-27T20:11:44Z"
+      }
+    },
+    {
+      "description": "Sent to Governor",
+      "date": "2026-11-18",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T05:02:15Z"
+      }
+    },
+    {
+      "description": "P.L. 24-44",
+      "date": "2026-11-18",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T05:02:15Z"
       }
     }
   ],
@@ -86,10 +110,30 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "P.L. 24-44",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/PL%2024-44%20(HB%2024-115%20SD1%20FY2027%20-%20%247.2M%20Identified%20Funding%20Sources%20for%20Legislative%20Appropriation).pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "MP Public Laws",
+      "citation": "P.L. 24-44",
+      "citation_type": "chapter",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://cnmileg.net/leg_sts.asp?legID=20161&secID=1",
@@ -104,7 +148,7 @@
     "division_id": "ocd-division/country:us/territory:mp"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:11:44Z",
+    "logs_latest_update": "2026-12-10T05:02:15Z",
     "text_extraction_latest_update": "2026-11-27T22:41:32.463727Z"
   }
 }
